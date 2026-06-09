@@ -1,0 +1,4 @@
+botCount,matchCount,totalMs,avgMatchMs,maxMatchMs,minMatchMs,champion,status
+100,4950,3176,0.64,12.7,0.14,"Bot-99",OK
+300,44850,27603,0.62,7.22,0.1,"Bot-251",OK
+500,124750,73030,0.59,14.37,0.1,"Bot-481",TIMEOUT

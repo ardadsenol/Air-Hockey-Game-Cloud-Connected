@@ -1,0 +1,25 @@
+Id,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e1,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,e2,m1
+StatusCode,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete
+Messages,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Full label,us-east-1:CPUUtilization,us-east-1:EBSByteBalance%,us-east-1:EBSIOBalance%,us-east-1:EBSReadBytes,us-east-1:EBSReadOps,us-east-1:EBSWriteBytes,us-east-1:EBSWriteOps,us-east-1:InstanceEBSIOPSExceededCheck,us-east-1:InstanceEBSThroughputExceededCheck,us-east-1:MetadataNoToken,us-east-1:NetworkIn,us-east-1:NetworkOut,us-east-1:NetworkPacketsIn,us-east-1:NetworkPacketsOut,us-east-1:StatusCheckFailed,us-east-1:StatusCheckFailed_AttachedEBS,us-east-1:StatusCheckFailed_Instance,us-east-1:StatusCheckFailed_System,us-east-1:CPUUtilization,us-east-1:EBSByteBalance%,us-east-1:EBSIOBalance%,us-east-1:EBSReadBytes,us-east-1:EBSReadOps,us-east-1:EBSWriteBytes,us-east-1:EBSWriteOps,us-east-1:InstanceEBSIOPSExceededCheck,us-east-1:InstanceEBSThroughputExceededCheck,us-east-1:MetadataNoToken,us-east-1:NetworkIn,us-east-1:NetworkOut,us-east-1:NetworkPacketsIn,us-east-1:NetworkPacketsOut,us-east-1:StatusCheckFailed,us-east-1:StatusCheckFailed_AttachedEBS,us-east-1:StatusCheckFailed_Instance,us-east-1:StatusCheckFailed_System,us-east-1:AWS/EC2 InstanceId:i-067df14b95580b5e2 CPUUtilization Average 60
+Label,CPUUtilization,EBSByteBalance%,EBSIOBalance%,EBSReadBytes,EBSReadOps,EBSWriteBytes,EBSWriteOps,InstanceEBSIOPSExceededCheck,InstanceEBSThroughputExceededCheck,MetadataNoToken,NetworkIn,NetworkOut,NetworkPacketsIn,NetworkPacketsOut,StatusCheckFailed,StatusCheckFailed_AttachedEBS,StatusCheckFailed_Instance,StatusCheckFailed_System,CPUUtilization,EBSByteBalance%,EBSIOBalance%,EBSReadBytes,EBSReadOps,EBSWriteBytes,EBSWriteOps,InstanceEBSIOPSExceededCheck,InstanceEBSThroughputExceededCheck,MetadataNoToken,NetworkIn,NetworkOut,NetworkPacketsIn,NetworkPacketsOut,StatusCheckFailed,StatusCheckFailed_AttachedEBS,StatusCheckFailed_Instance,StatusCheckFailed_System,CPUUtilization
+2026/06/02 11:05:00,2.595893217584812,99,99,149192192,8152,478049024,3784.5,,,0,152910553,489371,77254,7107.5,,,,,2.595893217584812,99,99,149192192,8152,478049024,3784.5,,,0,152910553,489371,77254,7107.5,,,,,2.595893217584812
+2026/06/02 11:06:00,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026/06/02 11:07:00,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026/06/02 11:08:00,,,,,,,,0,0,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,
+2026/06/02 11:09:00,,,,,,,,0,0,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,
+2026/06/02 11:10:00,1.2926666666666669,99,99,679936,30.6,72862924.8,1264.8,0,0,0,8843953,1431219.2,1751.6,1376.6,,,,,1.2926666666666669,99,99,679936,30.6,72862924.8,1264.8,0,0,0,8843953,1431219.2,1751.6,1376.6,,,,,1.2926666666666669
+2026/06/02 11:11:00,,,,,,,,0,0,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,
+2026/06/02 11:12:00,,,,,,,,0,0,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,
+2026/06/02 11:13:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:14:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:15:00,41.511,99,99,18022.4,0.4,1293516.8,27.8,0,0,0,458416.2,60540814.6,6704.8,40229.4,0,0,0,0,41.511,99,99,18022.4,0.4,1293516.8,27.8,0,0,0,458416.2,60540814.6,6704.8,40229.4,0,0,0,0,41.511
+2026/06/02 11:16:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:17:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:18:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:19:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:20:00,13.638333333333335,99,99,79872,4.5,2637824,36.75,0,0,0,106302,15857733,1769.6666666666667,10539.333333333334,0,0,0,0,13.638333333333335,99,99,79872,4.5,2637824,36.75,0,0,0,106302,15857733,1769.6666666666667,10539.333333333334,0,0,0,0,13.638333333333335
+2026/06/02 11:21:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:22:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:23:00,,,,,,,,0,0,,,,,,0,0,0,0,,,,,,,,0,0,,,,,,0,0,0,0,
+2026/06/02 11:24:00,,,,,,,,,,,,,,,0,0,0,0,,,,,,,,,,,,,,,0,0,0,0,
